@@ -1,0 +1,93 @@
+/* Stylesheet untuk ketiga halaman HTML: index.html, about.html, dan contact.html */
+/* Versi baru: Gabungan dari Pekerjaan Rumah Satu dengan semua modifikasi langkah-langkah */
+
+/* Aturan untuk tag body: dari Pekerjaan Rumah Satu */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+/* Aturan untuk skip link: Lompat ke Konten Utama (Langkah 1) */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 6px;
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  text-decoration: none;
+  z-index: 100;
+}
+.skip-link:focus {
+  top: 6px;
+}
+
+/* Aturan untuk tag header: dari Pekerjaan Rumah Satu */
+header {
+  background-color: #f0f8ff;
+}
+
+/* Langkah 3: Ubah elemen nav untuk inline-block dan lebar 80% */
+nav {
+  display: inline-block;
+  width: 80%;
+  background-color: #e6e6fa; /* Dari Pekerjaan Rumah Satu */
+}
+
+/* Langkah 4: Pemilih turunan untuk gambar di nav (lebar 10%, posisi relatif, top 20px) */
+nav img {
+  width: 10%;
+  position: relative;
+  top: 20px;
+}
+
+/* Langkah 2: Komentar pada gaya li (dari Pekerjaan Rumah Satu, dimodifikasi) */
+/* Gaya untuk li: display inline-block untuk layout horizontal, lebar auto untuk fleksibilitas */
+li {
+  display: inline-block;
+  width: auto;
+}
+
+/* Aturan untuk tag main: dari Pekerjaan Rumah Satu */
+main {
+  background-color: #fffacd;
+  font-size: 18px;
+}
+
+/* Langkah 5-7: Gaya kelas grid (grid dua kolom 40%, dengan penyesuaian justify-content, align-items, row-gap) */
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-between; /* Disesuaikan untuk spacing */
+  align-items: start; /* Disesuaikan untuk alignment */
+  row-gap: 20px; /* Disesuaikan untuk gap */
+}
+
+/* Langkah 6: Pemilih turunan untuk gambar di grid (lebar 100%) */
+.grid img {
+  width: 100%;
+}
+
+/* Langkah 8: Gaya kelas flex (flex dengan flex-wrap dan justify-content) */
+.flex {
+  display: flex;
+  flex-wrap: wrap; /* Bungkus item */
+  justify-content: space-around; /* Disesuaikan untuk spacing */
+}
+
+/* Aturan untuk tag footer: dari Pekerjaan Rumah Satu */
+footer {
+  background-color: #d3d3d3;
+}
+
+/* Aturan untuk tag h1: dari Pekerjaan Rumah Satu */
+h1 {
+  text-align: center;
+  font-family: Georgia, serif;
+  color: #2e8b57;
+}
+
+/* Aturan untuk tag p: dari Pekerjaan Rumah Satu */
+p {
+  line-height: 1.6;
+}
